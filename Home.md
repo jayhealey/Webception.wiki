@@ -6,7 +6,8 @@ utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ## v0.1.1
  * Windows Support (Merging/Comparing the various pull requests)
- * CodeCeption 2.0 support (It seems to already work, but we should check that)
+ * CodeCeption 2.0 support
+ * CodeCeption Envrionment Support
 
 ## v0.1.2
  * Better Feedback (See screenshots of failures in the interface)
